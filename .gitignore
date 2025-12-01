@@ -1,0 +1,22 @@
+/.venv/
+/node_modules/
+/dist/
+/build/
+/static/
+/.DS_Store
+/*.log
+
+# Django
+/backend/db.sqlite3
+/backend/__pycache__/
+/backend/**/__pycache__/
+
+# Vite
+/frontend/.vite/
+
+# Ignore old Node prototype
+/backend/package.json
+/backend/src/
+
+# Ignore old static frontend prototype
+/frontend/public/
